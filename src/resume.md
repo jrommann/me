@@ -1,3 +1,39 @@
+page: resume
+title: Resume
+---
+
+
+## Education
+**Bachelor of Science in Computer Science**\
+May 2008, Harding University, Searcy, AR
+
+Microsoft Certified Systems Administrator\
+November 2008
+
+## Professional Experience
+**Software Engineering**: 15+ years\
+**C#**: 15+ years\
+**C++**:  2+ years\
+**Other languages**: Python, PHP, JavaScript
+
+**Game Engines**:\
+**Unity**: 10+ years\
+**Godot**: 2+ years\
+**Unreal**: 1+ years
+
+**AI Developer Tools**: Claude Code, Codex, Perplexity, Local AI
+
+**11 Released Games**\
+**2 Released Applications**
+
+## Research Publications
+**PickStyle** (Co-Author)
+- [https://arxiv.org/abs/2510.07546](https://arxiv.org/abs/2510.07546)
+- [https://research.pickford.ai/pickstyle/](https://research.pickford.ai/pickstyle/)
+
+**Puppeteer** (Co-Author)
+- [https://arxiv.org/abs/2609.00369](https://arxiv.org/abs/2609.00369)
+
 ## Work History
 
 **November 2010 to Present**\
@@ -7,8 +43,7 @@ Freelance Software Engineer
 
 **February 2024 to October 2026**\
 Pickford AI - [https://www.pickford.ai/](https://www.pickford.ai/)
-- Whispers (Emmy finalist for interactive media)
-  - Shown at Sundance and Busan Film Festival
+- Whispers (Shown at Cannes, Sundance, and Busan, and selected as a finalist for the Emmy in Innovation in Emerging Media Programming.)
 	
 **Lead Renderer and Gameplay Engineer**, Unity and C#\
 Responsible for
@@ -18,7 +53,7 @@ Responsible for
 - Main and background character AI
 - Various support tools
 - Co-Author on two research papers
-  - [https://arxiv.org/abs/2609.00369](https://arxiv.org/abs/2609.00369) - PickStyle ([https://research.pickford.ai/pickstyle/](https://research.pickford.ai/pickstyle/))
+  - [https://arxiv.org/abs/2510.07546](https://arxiv.org/abs/2510.07546) - PickStyle ([https://research.pickford.ai/pickstyle/](https://research.pickford.ai/pickstyle/))
   - [https://arxiv.org/abs/2609.00369](https://arxiv.org/abs/2609.00369) - Puppeteer
 
 **Renderer and Gameplay Engineer**, Unreal and C++\
@@ -88,7 +123,6 @@ Responsible for
 
 **November 2012 – March 2013**\
 Mobile Internet Ltd - http://mobileinternet.com\
-
 **Unity 3D developer**\
 Responsible for
 - Implementing requirements and creating solutions for requested features for a network protocol simulator.
@@ -98,17 +132,16 @@ Responsible for
 **December 2011 – 2014**\
 File Harmonizer - Automates harmonizing MS Office file formats using filters.
 
-**Software Engineer**
+**Software Engineer**\
 Responsible for
 - The whole program and code base.
 - MS Office interop, WPF, and C#
 
 ---
 
-**November 2011**
+**November 2011**\
 Zigzag Animation - [http://zigzag.se](http://zigzag.se)\
-Swedish production company of animated films, children’s books, comics, music and sound design.
-
+Swedish production company of animated films, children’s books, comics, music and sound design.\
 **Web Developer**\
 Responsible for
 - Customizing a WordPress theme using CSS/PHP.
