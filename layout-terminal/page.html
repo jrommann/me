@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}} | Jacob Rommann</title>
+    <link rel="stylesheet" href="{{asset 'css/terminal.css'}}">
+  </head>
+  <body class="{{page}}">
+    <div class="term">
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span> {{title}}</div>
+      <div class="screen">
+        <div class="name">Jacob Rommann</div>
+        <div class="tag">Creator, builder, gamer and geek.</div>
+        <nav><a href="index.html">about</a> <a href="resume.html">resume</a> <a href="portfolio.html">portfolio</a> <a href="contact.html">contact</a></nav>
+        <hr>
+        <main>
+          {{~> content}}
+        </main>
+      </div>
+    </div>
+    <script>
+      document.querySelectorAll('body.resume main h2, body.portfolio main h2, body.about main h2, body.contact main h2').forEach(function (h) {
+        var wrap = document.createElement('div');
+        wrap.className = 'section-body';
+        while (h.nextSibling && h.nextSibling.nodeName !== 'H2') { wrap.appendChild(h.nextSibling); }
+        h.after(wrap);
+      });
+    </script>
+    <script>
+      document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+        if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      });
+    </script>
+  </body>
+</html>
