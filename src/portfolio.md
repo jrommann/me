@@ -28,6 +28,8 @@ PickStyle
 
 Puppeteer
 - [https://arxiv.org/abs/2609.00369](https://arxiv.org/abs/2609.00369)
+- [https://research.pickford.ai/puppeteer/](https://research.pickford.ai/puppeteer/)
+
 
 ### Zukor Interactive (Unity, Godot)
 Product pages with info and trailers. All games, but React Pro, are built with Unity. React Pro was built with Godot.
